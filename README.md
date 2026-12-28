@@ -39,3 +39,6 @@ CIFAR-10 dataset containing 50,000 training images and 10,000 testing images acr
 - Improve image clarity and quality.
 - Experiment with improved DCGAN architectures.
 - Train for more epochs and evaluate generated images.
+## Generated Images
+
+![GAN Generated Images](generated_images.png)
